@@ -2,7 +2,7 @@ function crearControladorReservas(servicio) {
   return {
     async listado(req, res, next) {
       try {
-        const reservas = await servicio.listar();
+        const { datos: reservas } = await servicio.listar();
         return res.render("reservas/lista", {
           titulo: "Listado",
           reservas,

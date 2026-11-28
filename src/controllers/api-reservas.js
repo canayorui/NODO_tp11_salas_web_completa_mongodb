@@ -102,7 +102,7 @@ function crearControladorApiReservas(servicio) {
         });
       }
 
-      const filtro = sala === undefined ? {} : { sala };
+      const filtro = sala === undefined ? {} : { sala }; //*
       const resultado = await servicio.listar(
         filtro,
         orden,
