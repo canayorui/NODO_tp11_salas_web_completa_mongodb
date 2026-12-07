@@ -11,6 +11,8 @@ function crearRouterReservas(controlador) {
 
   router.get("/", controlador.listado);
   router.get("/nueva", controlador.formulario);
+  router.get("/:id/editar", controlador.editar);
+  router.post("/:id/editar", controlador.guardarEdicion);
   router.get("/:id", controlador.detalle);
   router.post("/", validarReserva, controlador.crear);
 
