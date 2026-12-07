@@ -445,6 +445,7 @@ No se publican:
 - Casos inválidos (pagina=0, limite=21, etc.)
 ![pagina=0, limite=21](<imagenes/Captura de pantalla 2026-11-25 210903.png>)
 ![pagina = 4, limite1.3](<imagenes/Captura de pantalla 2026-11-25 211226.png>)
+![measaje = invalido](<imagenes/Captura de pantalla 2026-12-07 190245.png>)
 
 - MongoDB Atlas mostrando las 6 reservas
 ![reservas](<imagenes/Captura de pantalla 2026-11-25 213045.png>)
